@@ -1,0 +1,1 @@
+Outil d’analyse de marché : recherche d’offres par mot-clé et région via l’API Offres d’emploi v2, extraction/normalisation de compétences, calcul d’occurrences et indice de fiabilité. Usage interne, conformité ToS.
