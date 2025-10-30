@@ -1,0 +1,26 @@
+# claude.md — Projet {{project_name}}
+
+## 🎯 Objectif du projet
+{{project_description}}
+
+## 🧱 Contexte technique
+- Type : {{project_type}}
+- Stack : {{project_stack}}
+- Projet : {{scratch_or_existing}}
+- Workflow choisi : {{workflow}}
+- Contraintes : {{constraints}}
+
+## ✅ Règles Claude Code
+- Étapes courtes, diffs atomiques
+- Toujours lister les fichiers modifiés
+- Demander validation avant refactors ou grosses dépendances
+- Commits fréquents
+- Si workflow = TDD → tests avant code
+- Prioriser la simplicité
+
+## 🚀 Étape 0 (à coller dans Claude Code)
+{{step_0}}
+
+## ▶️ Étape 1
+{{step_1}}
+

@@ -1,0 +1,15 @@
+Here is the initial setup for this project.  
+Apply only the changes listed.  
+Use minimal diffs.
+
+Goal:
+{{project_description}}
+
+Stack:
+{{project_stack}}
+
+Step 0:
+{{step_0}}
+
+Once Step 0 is done, tell me and I’ll send Step 1.
+
